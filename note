@@ -1,0 +1,38 @@
+install 1: 
+
+npx create-next-app@16.1.6 text-to-voice
+
+cd text-to-voice
+
+npm run dev
+
+
+install 2:
+
+npx shadcn@latest --version 
+
+npx shadcn@3.8.5 init
+
+
+
+install 3:
+
+npm install @clerk/nextjs
+
+
+install 4 :
+
+npm install @prisma/adapter-pg @prisma/client @t3-oss/env-nextjs pg
+ 
+npm install --save-dev prisma @types/pg dotenv tsx
+
+
+npx prisma init --db
+
+
+check if database have made any changes then it will migrate:
+npx prisma migrate dev --name init
+
+npx prisma generate 
+
+npx prisma studio
